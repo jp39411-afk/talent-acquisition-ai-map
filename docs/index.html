@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Talent Acquisition AI Map</title>
+<meta name="description" content="Search AI skills and open-source projects for recruiters, sorted by stage of hiring.">
+<meta property="og:title" content="The Talent Acquisition AI Map"><meta property="og:description" content="Search AI skills and open-source projects for recruiters, sorted by stage of hiring."><meta property="og:type" content="website"><meta property="og:image" content="https://jp39411-afk.github.io/talent-acquisition-ai-map/preview.png">
+<style>
+:root{--bg:#F7F5F0;--card:#fff;--ink:#1E2A32;--mut:#54616A;--line:#DCD8CE;--ac:#1F5F64;--soft:#E3EEED}
+@media(prefers-color-scheme:dark){:root{--bg:#151C21;--card:#1E272D;--ink:#EEF1F2;--mut:#A9B5BC;--line:#34414A;--ac:#7CC4C6;--soft:#203A3C}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.w{max-width:1080px;margin:auto;padding:0 20px}header{padding:44px 0 20px}h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+header p{max-width:62ch;color:var(--mut);margin:0 0 8px}a{color:var(--ac)}
+.bar{position:sticky;top:0;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);z-index:2}.row{display:flex;gap:10px;flex-wrap:wrap}
+input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:11px 12px;min-height:46px}input{flex:1 1 260px;min-width:0}select{flex:0 1 auto;max-width:100%}
+.tabs{display:flex;gap:6px;margin-bottom:10px}.tabs button{font:inherit;min-height:44px;padding:8px 16px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;cursor:pointer}.tabs button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--bg);font-weight:600}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}#n{color:var(--mut);margin:16px 0 8px}
+ul{list-style:none;margin:0;padding:0}li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+li h2{font-size:18px;margin:0 0 4px;overflow-wrap:anywhere}li p{margin:0 0 8px;max-width:80ch;overflow-wrap:anywhere}.m{font-size:14px;color:var(--mut);display:flex;gap:4px 16px;flex-wrap:wrap}.pk{background:var(--soft);color:var(--ac);padding:0 8px;border-radius:5px;font-weight:600}
+#more{font:inherit;min-height:46px;padding:10px 20px;border-radius:8px;border:1px solid var(--ac);background:none;color:var(--ac);cursor:pointer;margin:8px 0 30px}footer{border-top:1px solid var(--line);padding:22px 0 50px;color:var(--mut)}
+@media(max-width:560px){.bar{position:static}select{flex:1 1 100%}}
+</style></head><body><div class="w"><header><h1>The Talent Acquisition AI Map</h1><p>Search 1,920 AI skills and 769 open-source projects for recruiters. Every entry links to the person or organisation behind it.</p></header></div>
+<div class="bar"><div class="w"><div class="tabs" role="group" aria-label="What to search"><button id="ts" aria-pressed="true">Skills</button><button id="tr" aria-pressed="false">Projects</button></div>
+<div class="row"><input id="q" type="search" placeholder="Try: boolean, debrief, offer" aria-label="Search"><select id="c" aria-label="Filter"></select><select id="l" aria-label="Licence"><option value="">Any licence</option><option value="1">Licence allows copying</option></select></div></div></div>
+<main class="w"><p id="n" role="status">Loading the map…</p><ul id="o"></ul><button id="more" hidden>Show more</button></main>
+<footer><div class="w">A listing is not a recommendation. Check each project before you use it. <a href="https://github.com/jp39411-afk/talent-acquisition-ai-map">How this was made, credits and corrections</a> · Made by <a href="https://www.linkedin.com/in/jpp39/">James</a></div></footer>
+<script>
+const $=i=>document.getElementById(i);let D,t='skills',k=40;const ok=/^(MIT|Apache|BSD|CC0|Unlicense|ISC)/;
+function el(g,x,c){const e=document.createElement(g);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+function ln(x,u){const a=el('a',x);if(/^https:\/\/github\.com\//.test(u))a.href=u;return a}
+function opts(){const f=t=='skills'?'stage':'type',s=$('c');s.replaceChildren(new Option(t=='skills'?'All stages':'All types',''));[...new Set(D[t].map(x=>x[f]))].forEach(v=>s.add(new Option(v,v)))}
+function draw(){const w=$('q').value.toLowerCase().split(/\s+/).filter(Boolean),c=$('c').value,l=$('l').value,f=t=='skills'?'stage':'type';
+const r=D[t].filter(x=>(!c||x[f]==c)&&(!l||ok.test(x.licence))&&w.every(q=>((x.name||'')+' '+x.repo+' '+x.desc+' '+x[f]).toLowerCase().includes(q)));
+$('n').textContent=r.length?r.length.toLocaleString('en')+(t=='skills'?' skills':' projects'):'Nothing matches. Try a shorter word or clear a filter.';
+$('o').replaceChildren(...r.slice(0,k).map(x=>{const i=el('li'),h=el('h2');h.append(ln(x.name||x.repo.split('/')[1],x.url));const m=el('div',null,'m');if(x.pick)m.append(el('span','Starter pick','pk'));const b=el('span','By ');b.append(ln(x.author,'https://github.com/'+x.author));m.append(b);
+if(x.name){const p=el('span','In ');p.append(ln(x.repo.split('/')[1],'https://github.com/'+x.repo));m.append(p)}m.append(el('span',x[f]),el('span','Licence: '+x.licence));if(x.stars)m.append(el('span',x.stars+(x.stars==1?' star':' stars')));i.append(h,el('p',x.desc),m);return i}));$('more').hidden=r.length<=k}
+function tab(v){t=v;k=40;$('ts').setAttribute('aria-pressed',v=='skills');$('tr').setAttribute('aria-pressed',v!='skills');opts();draw()}
+$('ts').onclick=()=>tab('skills');$('tr').onclick=()=>tab('repos');['q','c','l'].forEach(i=>$(i).oninput=()=>{k=40;draw()});$('more').onclick=()=>{k+=40;draw()};
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;tab('skills')}).catch(()=>{$('n').textContent='The map could not load. Refresh the page, or browse it on GitHub using the link below.'});
+</script></body></html>
