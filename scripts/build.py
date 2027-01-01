@@ -31,13 +31,12 @@ def user_link(x): return f"[{md(x['author'])}](https://github.com/{x['user']})"
 
 
 def write_csv(name, rows, cols):
-    for folder in ('data', 'docs'):
-        with open(ROOT / folder / name, 'w', newline='', encoding='utf-8-sig') as f:
-            w = csv.writer(f)
-            w.writerow([label for _, label in cols])
-            for x in rows:
-                # A leading apostrophe stops spreadsheets running text as a formula.
-                w.writerow([("'" + str(x[k]) if str(x[k])[:1] in ('=', '+', '-', '@') else x[k]) for k, _ in cols])
+    with open(ROOT / 'data' / name, 'w', newline='', encoding='utf-8-sig') as f:
+        w = csv.writer(f)
+        w.writerow([label for _, label in cols])
+        for x in rows:
+            # A leading apostrophe stops spreadsheets running text as a formula.
+            w.writerow([("'" + str(x[k]) if str(x[k])[:1] in ('=', '+', '-', '@') else x[k]) for k, _ in cols])
 
 
 def build():
