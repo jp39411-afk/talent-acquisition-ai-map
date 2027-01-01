@@ -1,8 +1,8 @@
 # Role intake and job ads
 
-111 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+112 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
-## Job descriptions and ads (52)
+## Job descriptions and ads (53)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [Write job posting](https://github.com/alluvoai/ki-plugin-personaldienstleister/blob/HEAD/plugins/alluvo/skills/write-job-posting/SKILL.md) | Stellenanzeige schreiben, Stellenausschreibung erstellen, Stellenanzeige überarbeiten, Anzeige AGG-konform machen, Stellenanzeige veröffentlichen, im Talent Hub ausschreiben — write or check a job posting (AGG, AÜG, pay… | [alluvo](https://github.com/alluvoai) | Claude + Codex | Proprietary |
 | [Zahajeni naboru](https://github.com/Pavlosaa/human-resources-cz/blob/HEAD/skills/zahajeni-naboru/SKILL.md) | Helps a manager start hiring: role, pay range, job ad and discrimination check | [Pavel Vysloužil](https://github.com/Pavlosaa) | Claude | Apache-2.0 |
 | [Job description writer](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/job-description-writer/SKILL.md) | Writes a clear, honest job description and job ad from a role scorecard, with the work described in plain verbs, a short list of real requirements, pay and location stated where possible, and a fair account of the hard parts. | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |
+| [Cybersecurity jobs](https://github.com/founden-bot/cyberjobs-plugin/blob/HEAD/skills/cybersecurity-jobs/SKILL.md) | Search live cybersecurity jobs across the US, UK, Canada, and Europe, inspect full job postings and visa/clearance details, compare stated salaries by specialty or employer, and query companies hiring security teams by tool stack. | [CyberJobs.cc](https://github.com/founden-bot) | Claude | MIT |
 
 ## Role intake and hiring plans (59)
 

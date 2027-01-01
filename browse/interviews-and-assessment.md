@@ -1,6 +1,6 @@
 # Interviews and assessment
 
-314 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+313 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Reference and background checks (11)
 
@@ -206,7 +206,7 @@
 | [Test recruiter](https://github.com/polar-bear-org/claude-skills/blob/HEAD/packs/design-sprint-pack/skills/test-recruiter/SKILL.md) | Gets five real target users booked for the sprint's test day, with a screener, sourcing routes, incentives, scheduling, and consent terms, part of the Design Sprint Pack by 90n. | [90n](https://github.com/polar-bear-org) | Claude | See repo |
 | [Weekly time audit](https://github.com/incredible-one/business-agent-skills/blob/HEAD/skills/founder-and-executive/weekly-time-audit/SKILL.md) | Analyze last week's calendar events by business category (customers, product, hiring, admin, internal) into a plain-English Markdown time breakdown. | [Norditech AB](https://github.com/incredible-one) | Claude | MIT |
 
-## Interview guides and questions (140)
+## Interview guides and questions (139)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -349,4 +349,3 @@
 | [Xhs recruitment fangbibi](https://github.com/Ivor-NCUT/xhs-recruitment-fangbibi/blob/HEAD/%E6%8B%9B%E8%81%98%E7%B1%BB%E5%B0%8F%E7%BA%A2%E4%B9%A6%E7%AC%94%E8%AE%B0%40%E6%96%B9%E6%AF%94%E6%AF%94/SKILL.md) | Interviews you about a role, then writes a Xiaohongshu recruiting post | [Ivor-NCUT](https://github.com/Ivor-NCUT) | Claude + Codex | Not stated |
 | [Phone screen script](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/phone-screen-script/SKILL.md) | Prepares a 20 to 30 minute recruiter phone or video screen with a fixed set of questions, the logistics to confirm, a pay expectations check that avoids salary history, notes in a set format, and a clear pass rule. | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |
 | [Structured interview builder](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/structured-interview-builder/SKILL.md) | Turns a role scorecard into a structured interview kit with behavioural and situational questions for each competency, follow-up probes, a 1 to 4 rating scale with written anchors, a fixed interview order and an interviewer guide. | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |
-| [Job ready repo review](https://github.com/Metoolok/job-ready-repo-review/blob/HEAD/SKILL.md) | Reviews a GitHub repository the way a recruiter and a technical interviewer would, before the user puts it on a CV or sends it with an application. | [Metin Mert Turan](https://github.com/Metoolok) | Claude | MIT |

@@ -1,6 +1,6 @@
 # Screening and shortlisting
 
-125 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+126 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Resume parsing and summaries (15)
 
@@ -22,7 +22,7 @@
 | [Rp verify](https://github.com/andrew-shwetzer/recruiter-plugin/blob/HEAD/skills/rp-verify/SKILL.md) | The user invokes: /rp-verify candidate name (--resume path) (--refs " name, email; name, email") | [Talent Signals](https://github.com/andrew-shwetzer) | Claude | Proprietary |
 | [Worker profile normalizer](https://github.com/a1e99/a1ex-Claude-code-hr-recruitment-ai-skills-professional-hr-pack-11/blob/HEAD/skills/worker-profile-normalizer/SKILL.md) | Skill ID: worker-profile-normalizer | [a1ex](https://github.com/a1e99) | Claude | MIT |
 
-## Screening and shortlists (110)
+## Screening and shortlists (111)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -136,3 +136,4 @@
 | [Track applications](https://github.com/Himalayas-App/himalayas-plugin/blob/HEAD/skills/track-applications/SKILL.md) | Keep the user's Himalayas application tracker current and handle messages from companies, covering saving jobs, moving them through applied, interviewing, negotiation and hired, recording outcomes, reviewing what needs… | [Himalayas](https://github.com/Himalayas-App) | Claude + Codex | MIT |
 | [Triage data quality](https://github.com/alluvoai/ki-plugin-personaldienstleister/blob/HEAD/plugins/alluvo/skills/triage-data-quality/SKILL.md) | Finds and sorts data quality issues in staffing records (German) | [alluvo](https://github.com/alluvoai) | Claude + Codex | Proprietary |
 | [Amberx screen](https://github.com/codypham01/AmberX_v2.0/blob/HEAD/.claude/skills/amberx-screen/SKILL.md) | Run the AmberX recruiting workflow for one job requisition - intake with the hiring manager, JD check, criteria the recruiter approves, CV screening (PDF, DOCX, TXT, MD, scans via OCR, folders, ZIP) behind a Privacy Gate… | [codypham01](https://github.com/codypham01) | Claude | Not stated |
+| [Resume proof](https://github.com/abccd77/resume-proof/blob/HEAD/SKILL.md) | Local bilingual resume audit. | [abccd77](https://github.com/abccd77) | Claude | MIT |

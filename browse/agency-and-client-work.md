@@ -1,6 +1,6 @@
 # Agency and client work
 
-121 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+122 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Winning clients (48)
 
@@ -55,7 +55,7 @@
 | [Team ops mapper](https://github.com/polar-bear-org/claude-skills/blob/HEAD/packs/designops-pack/skills/team-ops-mapper/SKILL.md) | Interviews a design lead and writes the map of how the team actually works today (rituals, handoffs, tools, decisions, pains), part of the DesignOps Pack by 90n. | [90n](https://github.com/polar-bear-org) | Claude | See repo |
 | [Work the desk](https://github.com/kolverahq/kolvera-skills/blob/HEAD/skills/work-the-desk/SKILL.md) | Review Kolvera desk health, triage authorised New Leads, inspect pending actions and propose relevant outreach. | [Kolvera](https://github.com/kolverahq) | Claude | MIT |
 
-## Managing clients and placements (73)
+## Managing clients and placements (74)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -132,3 +132,4 @@
 | [Win ideal client profile](https://github.com/polar-bear-org/claude-skills/blob/HEAD/packs/finding-clients-pack/skills/win-ideal-client-profile/SKILL.md) | Builds an Ideal Client Profile from your best and worst past engagements, naming the situation and trigger that makes clients need you, the job they hire you for, who decides and the red flags to walk away from. | [90n](https://github.com/polar-bear-org) | Claude | See repo |
 | [Work out bill rate](https://github.com/DreachAI/dreach-staffing-skills/blob/HEAD/skills/work-out-bill-rate/SKILL.md) | Works out a staffing bill rate from a pay rate, a markup or a target margin, showing payroll taxes, workers' comp and what is left. | [Dreach](https://github.com/DreachAI) | Claude | MIT |
 | [Write submittal](https://github.com/DreachAI/dreach-staffing-skills/blob/HEAD/skills/write-submittal/SKILL.md) | Writes the email that presents a candidate to a client, matching each must-have to proof from the resume and screen notes, with anything unproven kept for the recruiter. | [Dreach](https://github.com/DreachAI) | Claude | MIT |
+| [Head of people agent](https://github.com/bhaweshtibrewal/head-of-people-agent/blob/HEAD/skills/head-of-people-agent/SKILL.md) | Use when you think about a first hire: person, contractor or AI agent, what it really costs in a year and when your cash ends, a job description for your first human engineer, a paid work sample with a marking key, reference… | [Bhawesh Tibrewal](https://github.com/bhaweshtibrewal) | Claude + Codex | Apache-2.0 |

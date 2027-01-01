@@ -1,6 +1,6 @@
 # Recruiting Skills on GitHub
 
-**A map of 1,695 AI skills for recruiters, sorted by hiring stage. See what each one does, who made it and where to get it.**
+**A map of 1,694 AI skills for recruiters, sorted by hiring stage. See what each one does, who made it and where to get it.**
 
 Updated automatically every week. Last checked 1 January 2027.
 
@@ -10,7 +10,7 @@ Updated automatically every week. Last checked 1 January 2027.
 
 I lead talent acquisition and build AI tools in my spare time. Useful AI skills for recruiters are scattered across GitHub, and hard to find unless you already know what to search for. So I mapped them.
 
-Everything here was made by other people. The map links to **740 authors and organisations**, and [every one is credited](CREDITS.md). If something helps you, star the original project.
+Everything here was made by other people. The map links to **738 authors and organisations**, and [every one is credited](CREDITS.md). If something helps you, star the original project.
 
 > **Use at your own risk.** I didn't make these tools and haven't tested them all. Check any tool before you download, install or run it. I'm not responsible for problems they cause. [Read the full disclaimer](DISCLAIMER.md).
 
@@ -18,20 +18,20 @@ Everything here was made by other people. The map links to **740 authors and org
 
 | Stage | What it helps with | Skills |
 |---|---|---|
-| [Role intake and job ads](browse/role-intake-and-job-ads.md) | Agree what the job is and write the ad | 111 |
-| [Sourcing and talent mapping](browse/sourcing-and-talent-mapping.md) | Work out where people are and find them | 218 |
-| [Screening and shortlisting](browse/screening-and-shortlisting.md) | Compare applications with the criteria | 125 |
-| [Outreach and candidate messages](browse/outreach-and-candidate-messages.md) | Write to candidates and keep them informed | 78 |
-| [Interviews and assessment](browse/interviews-and-assessment.md) | Build interviews, score them and debrief | 314 |
-| [Offers, pay and onboarding](browse/offers-pay-and-onboarding.md) | Benchmark pay, make offers, plan the first months | 167 |
-| [Employer brand and marketing](browse/employer-brand-and-marketing.md) | Careers pages, LinkedIn and recruitment marketing | 64 |
+| [Role intake and job ads](browse/role-intake-and-job-ads.md) | Agree what the job is and write the ad | 112 |
+| [Sourcing and talent mapping](browse/sourcing-and-talent-mapping.md) | Work out where people are and find them | 220 |
+| [Screening and shortlisting](browse/screening-and-shortlisting.md) | Compare applications with the criteria | 126 |
+| [Outreach and candidate messages](browse/outreach-and-candidate-messages.md) | Write to candidates and keep them informed | 77 |
+| [Interviews and assessment](browse/interviews-and-assessment.md) | Build interviews, score them and debrief | 313 |
+| [Offers, pay and onboarding](browse/offers-pay-and-onboarding.md) | Benchmark pay, make offers, plan the first months | 165 |
+| [Employer brand and marketing](browse/employer-brand-and-marketing.md) | Careers pages, LinkedIn and recruitment marketing | 63 |
 | [Recruiting analytics and reporting](browse/recruiting-analytics-and-reporting.md) | Funnels, dashboards and reports | 51 |
-| [Agency and client work](browse/agency-and-client-work.md) | Win clients and manage placements | 121 |
+| [Agency and client work](browse/agency-and-client-work.md) | Win clients and manage placements | 122 |
 | [Compliance and AI rules](browse/compliance-and-ai-rules.md) | Fairness, privacy and employment rules | 89 |
-| [Wider HR and people](browse/wider-hr-and-people.md) | HR work beyond hiring | 301 |
+| [Wider HR and people](browse/wider-hr-and-people.md) | HR work beyond hiring | 300 |
 | [Setup and helpers](browse/setup-and-helpers.md) | Set up a skill pack and find your way around | 56 |
 
-The map also lists 767 open-source [projects by type](browse/projects.md), including the collections these skills come from: AI recruiting app (217) · Analytics and reporting (158) · ATS or HR system (59) · Recruiting or CV tool (47) · Job board or portal (22) · Guides, templates and resources (20).
+The map also lists 765 open-source [projects by type](browse/projects.md), including the collections these skills come from: AI recruiting app (217) · Analytics and reporting (158) · ATS or HR system (59) · Recruiting or CV tool (47) · Job board or portal (22) · Guides, templates and resources (20).
 
 ## Ten to start with
 

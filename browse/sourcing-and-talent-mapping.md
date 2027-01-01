@@ -1,8 +1,8 @@
 # Sourcing and talent mapping
 
-218 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+220 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
-## Boolean and X-ray search (8)
+## Boolean and X-ray search (9)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [Sourcing candidates with boolean](https://github.com/VelocityBranding/claude-skills-for-recruiters/blob/HEAD/boolean-sourcing/SKILL.md) | Use when a recruiter has a job spec or role title and needs to find candidates on LinkedIn, Google, job boards or CV databases, or asks for a Boolean string, X-ray search, search terms or "where do I find these people". | [Will Silk](https://github.com/VelocityBranding) | Claude | MIT |
 | [X-ray](https://github.com/Guest012/xray-skill/blob/HEAD/SKILL.md) | Run Google X-ray LinkedIn searches to source candidates for a role. | [Guest012](https://github.com/Guest012) | Claude | Not stated |
 | [X-ray](https://github.com/Frederic-Klingen-Personalberatung/Recruiting-Skills-for-AI-Agents/blob/HEAD/SKILL.md) | LinkedIn x-ray search. Find public LinkedIn profiles via site-restricted web search (site:linkedin.com/in/) without logging in. Boolean query builder, runs through a search API, a browser tool, or pasted results. | [Frederic Klingen Personalberatung](https://github.com/Frederic-Klingen-Personalberatung) | Claude | See repo |
+| [Domain X-ray](https://github.com/agentapigate-dev/domain-xray/blob/HEAD/SKILL.md) | Run instant competitive intelligence X-rays on any company domain (Authority Score, Referring Domains, Global Web Rank, live corporate ATS hiring radar, department mix, and head-to-head competitor battlecards) with zero API… | [AgentAPIGate Maintainers](https://github.com/agentapigate-dev) | Claude | MIT |
 
 ## Talent market research (38)
 
@@ -58,7 +59,7 @@
 | [Talent pool rediscovery](https://github.com/jamalbe05/talent-acquisition-os/blob/HEAD/skills/talent-pool-rediscovery/SKILL.md) | Turns a talent pool or ATS export into a warm talent engine for a newly opened role, before external sourcing. | [jamalbe05](https://github.com/jamalbe05) | Claude + Codex | CC BY-NC (non-commercial) |
 | [Talent supply sizing](https://github.com/jamalbe05/talent-acquisition-os/blob/HEAD/skills/talent-supply-sizing/SKILL.md) | Estimates how many people could realistically do a role in the target market, and how much of that estimate you can actually prove. | [jamalbe05](https://github.com/jamalbe05) | Claude + Codex | CC BY-NC (non-commercial) |
 
-## Finding candidates (172)
+## Finding candidates (173)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -232,5 +233,6 @@
 | [Workplace fairness sg](https://github.com/adamriofc/singapore-business-agent-skills/blob/HEAD/hr-sg/skills/workplace-fairness-sg/SKILL.md) | Audit recruitment ads and HR policies against Singapore Workplace Fairness Legislation (WFA) and TAFEP Tripartite Guidelines across 5 protected characteristics. | [adamriofc](https://github.com/adamriofc) | Claude | AGPL-3.0 |
 | [人才校招·通道](https://github.com/JennyCC567/agent_skills/blob/HEAD/%E4%BA%BA%E6%89%8D%E6%A0%A1%E6%8B%9B%C2%B7%E9%80%9A%E9%81%93/SKILL.md) | Campus recruiting programme management at around 1,000 hires a year | [JennyCC567](https://github.com/JennyCC567) | Claude | Not stated |
 | [Candidate sourcing](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/candidate-sourcing/SKILL.md) | Plan where one role's candidates are and how to find them: evidence to search for, ranked channels (past applicants first), a market map, broad and narrow search strings, calibration and stop rules, then a short prospect… | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC-BY-SA-4.0 |
-| [LinkedIn review](https://github.com/felipecastro-data/multi-agent-linkedin-profile-review/blob/HEAD/.claude/skills/linkedin-review/SKILL.md) | Run Felipe's multi-agent LinkedIn and career review (scraper → recruiter + career coach in parallel → synthesis) and publish it to the LinkedIn Review web app on Google Apps Script. | [Felipe Castro](https://github.com/felipecastro-data) | Claude | MIT |
 | [Candidate sourcing outreach](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/candidate-sourcing-outreach/SKILL.md) | Plans where to find candidates for a role, builds search strings for professional networks and job sites, and writes short, personal outreach messages and one polite follow-up that respect consent, privacy law and platform rules. | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |
+| [Talent sourcing](https://github.com/Zliptal/talent-sourcing-skill/blob/HEAD/skills/talent-sourcing/SKILL.md) | Find, shortlist and (only when asked) contact candidates for a role using the user's Zliptal account. | [Zliptal](https://github.com/Zliptal) | Claude | MIT |
+| [Signalforge b2b enrichment](https://github.com/signalforge-io/b2b-enrichment-mcp/blob/HEAD/skills/signalforge-b2b-enrichment/SKILL.md) | Enrich B2B accounts, Shopify e-commerce stores, and company hiring velocity via SignalForge's 3 zero-proxy Apify MCP Actors. | [SignalForge](https://github.com/signalforge-io) | Claude | Not stated |
