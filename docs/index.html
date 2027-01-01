@@ -69,8 +69,10 @@ function view(n){v=n;cat='';sk=null;open={};more={};setup();draw()}
 $('clr').onclick=()=>{cat='';$('q').value=$('l').value='';tasks();$('t').value='';open={};more={};draw();$('q').focus()};$('o').onclick=()=>{const on=$('bar').classList.toggle('on');$('o').setAttribute('aria-expanded',on);$('o').textContent=on?'Fewer filters':'More filters'};$('ts').onclick=()=>view('skills');$('tp').onclick=()=>view('projects');$('s').onchange=e=>pick(e.target.value);['q','t','l','g'].forEach(i=>$(i).addEventListener(i=='q'?'input':'change',()=>{open={};more={};draw()}));
 fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;['skills','projects'].forEach(k=>D[k].forEach(x=>x._=[x.name,x.desc,x.stage,x.task,x.type,x.author,x.user,x.repo,x.works].join(' ').toLowerCase()));const p=new URLSearchParams(location.search);if(p.get('view')=='projects')v='projects';setup();if(cats().includes(p.get('category')))cat=p.get('category');tasks();$('t').value=p.get('task')||'';if($('t').selectedIndex<0)$('t').value='';$('q').value=p.get('q')||'';draw()}).catch(()=>{$('e').textContent='The table could not load. Refresh the page, or browse it on GitHub using the link below.'});
 
-// Visit counter: one visit per browser session, and only on the live site. Stays hidden if the service is down.
+// Visit counter: one visit per browser session, and only on the live site.
+// Visits are always counted, but the number stays hidden until it reaches SHOW_FROM, or if the service is down.
+const SHOW_FROM=500;
 (async()=>{if(location.hostname!='jp39411-afk.github.io')return;let seen=false;try{seen=sessionStorage.getItem('counted')}catch{}
 try{const r=await fetch('https://abacus.jasoncameron.dev/'+(seen?'get':'hit')+'/jp39411-afk.github.io/talent-acquisition-ai-map',{credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)return;const n=(await r.json()).value;if(!Number.isInteger(n))return;
-try{sessionStorage.setItem('counted','1')}catch{}$('vn').textContent=n.toLocaleString('en')+(n==1?' visit':' visits');$('vis').hidden=false}catch{}})();
+try{sessionStorage.setItem('counted','1')}catch{}$('vn').textContent=n.toLocaleString('en')+(n==1?' visit':' visits');$('vis').hidden=n<SHOW_FROM}catch{}})();
 </script></body></html>
