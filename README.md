@@ -1,30 +1,33 @@
-# The Talent Acquisition AI Map
+# Recruiting Skills on GitHub
 
-**1,920 AI skills and 769 open-source projects for recruiters, sorted by stage of hiring.**
+**A map of 1,667 AI skills for recruiters, sorted by hiring stage. See what each one does, who made it and where to get it.**
 
-I lead talent acquisition and build AI tools in my spare time. Useful AI tools for recruiters are scattered across GitHub, and hard to find unless you already know what to search for. So I mapped them.
+### [Open the searchable table →](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
 
-### [Search the map →](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
+[![The table, with skills grouped by recruiting stage](docs/preview.png)](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
 
-Everything here was made by other people. This map links to **742 authors and organisations**, and [every one is credited](CREDITS.md). If something helps you, star the original project.
+I lead talent acquisition and build AI tools in my spare time. Useful AI skills for recruiters are scattered across GitHub, and hard to find unless you already know what to search for. So I mapped them.
+
+Everything here was made by other people. The map links to **731 authors and organisations**, and [every one is credited](CREDITS.md). If something helps you, star the original project.
 
 ## Browse by stage
 
 | Stage | What it helps with | Skills |
 |---|---|---|
-| [Role intake and job ads](browse/role-intake-and-job-ads.md) | Agree what the job is and write the ad | 119 |
-| [Sourcing and talent mapping](browse/sourcing-and-talent-mapping.md) | Work out where people are and find them | 162 |
-| [Screening and shortlisting](browse/screening-and-shortlisting.md) | Compare applications with the criteria | 158 |
-| [Outreach and candidate messages](browse/outreach-and-candidate-messages.md) | Write to candidates and keep them informed | 153 |
-| [Interviews and assessment](browse/interviews-and-assessment.md) | Build interviews, score them and debrief | 414 |
-| [Offers, pay and onboarding](browse/offers-pay-and-onboarding.md) | Benchmark pay, make offers, plan the first months | 194 |
-| [Employer brand and marketing](browse/employer-brand-and-marketing.md) | Careers pages, LinkedIn and recruitment marketing | 53 |
-| [Recruiting analytics and reporting](browse/recruiting-analytics-and-reporting.md) | Funnels, dashboards and reports | 118 |
-| [Agency and client work](browse/agency-and-client-work.md) | Win clients and manage placements | 65 |
-| [Compliance and AI rules](browse/compliance-and-ai-rules.md) | Fairness, privacy and employment rules | 102 |
-| [Wider HR and people](browse/wider-hr-and-people.md) | HR work beyond hiring | 382 |
+| [Role intake and job ads](browse/role-intake-and-job-ads.md) | Agree what the job is and write the ad | 109 |
+| [Sourcing and talent mapping](browse/sourcing-and-talent-mapping.md) | Work out where people are and find them | 215 |
+| [Screening and shortlisting](browse/screening-and-shortlisting.md) | Compare applications with the criteria | 124 |
+| [Outreach and candidate messages](browse/outreach-and-candidate-messages.md) | Write to candidates and keep them informed | 76 |
+| [Interviews and assessment](browse/interviews-and-assessment.md) | Build interviews, score them and debrief | 306 |
+| [Offers, pay and onboarding](browse/offers-pay-and-onboarding.md) | Benchmark pay, make offers, plan the first months | 161 |
+| [Employer brand and marketing](browse/employer-brand-and-marketing.md) | Careers pages, LinkedIn and recruitment marketing | 63 |
+| [Recruiting analytics and reporting](browse/recruiting-analytics-and-reporting.md) | Funnels, dashboards and reports | 49 |
+| [Agency and client work](browse/agency-and-client-work.md) | Win clients and manage placements | 121 |
+| [Compliance and AI rules](browse/compliance-and-ai-rules.md) | Fairness, privacy and employment rules | 88 |
+| [Wider HR and people](browse/wider-hr-and-people.md) | HR work beyond hiring | 299 |
+| [Setup and helpers](browse/setup-and-helpers.md) | Set up a skill pack and find your way around | 56 |
 
-Looking for apps, dashboards and applicant tracking systems? See [projects by type](browse/projects.md): Analytics and reporting (158) · AI recruiting app (218) · Guides, templates and resources (20) · Recruiting or CV tool (47) · Job board or portal (22) · ATS or HR system (59).
+The map also lists 757 open-source [projects by type](browse/projects.md), including the collections these skills come from: Analytics and reporting (158) · AI recruiting app (218) · Guides, templates and resources (20) · Recruiting or CV tool (47) · Job board or portal (22) · ATS or HR system (59).
 
 ## Ten to start with
 
@@ -48,20 +51,20 @@ Chosen by comparing the skill files with Claude Code, not by testing them on liv
 A **skill** is a set of written instructions that teaches an AI assistant, such as Claude or Codex, to do one job well. You install it once, then ask in plain English.
 
 1. Pick one task you do every week, such as writing outreach.
-2. Find a skill for it in the map and read its instructions.
+2. Find a skill for it in the table and read its instructions.
 3. Try it on a made-up role first. Use real candidate data only in tools your company has approved.
 
 ## How I made it
 
-I searched GitHub in December 2026 for "talent acquisition", plus 35 searches for recruiting and HR skills, using Claude Code to collect and sort the results. I left out empty repositories, personal portfolios and copies I could identify.
+I searched GitHub in December 2026 for "talent acquisition", plus 35 searches for recruiting and HR skills, using Claude Code to collect and sort the results. I left out empty repositories, personal portfolios, skills that have nothing to do with hiring or HR, and copies I could identify.
 
 **Please know:**
 
-- Stages and types were assigned by keyword, so some will be wrong.
+- Stages, tasks and types were assigned by keyword, so some will be wrong.
 - Descriptions are shortened from each project, and some were translated into English.
 - A listing is not a recommendation. Check a project's code, licence and data handling before you use it.
 - "Not stated" means I found no licence. You can read the project, but ask the author before you copy it.
-- "Author" is the GitHub account that hosts the project.
+- "Author" is the name given in the project's own licence or plugin file, or the GitHub username if there isn't one.
 
 The full data is in [data/](data) as two CSV files.
 

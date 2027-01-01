@@ -1,36 +1,70 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Talent Acquisition AI Map</title>
-<meta name="description" content="Search AI skills and open-source projects for recruiters, sorted by stage of hiring.">
-<meta property="og:title" content="The Talent Acquisition AI Map"><meta property="og:description" content="Search AI skills and open-source projects for recruiters, sorted by stage of hiring."><meta property="og:type" content="website"><meta property="og:image" content="https://jp39411-afk.github.io/talent-acquisition-ai-map/preview.png">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recruiting Skills on GitHub: a map of 1,667 AI skills</title>
+<meta name="description" content="A free, searchable table of 1,667 AI skills for recruiters, sorted by hiring stage, with what each one does and who made it.">
+<meta property="og:title" content="Recruiting Skills on GitHub"><meta property="og:description" content="A free, searchable table of 1,667 AI skills for recruiters, sorted by hiring stage, with what each one does and who made it."><meta property="og:type" content="website"><meta property="og:url" content="https://jp39411-afk.github.io/talent-acquisition-ai-map/"><meta property="og:image" content="https://jp39411-afk.github.io/talent-acquisition-ai-map/preview.png"><meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--bg:#F7F5F0;--card:#fff;--ink:#1E2A32;--mut:#54616A;--line:#DCD8CE;--ac:#1F5F64;--soft:#E3EEED}
-@media(prefers-color-scheme:dark){:root{--bg:#151C21;--card:#1E272D;--ink:#EEF1F2;--mut:#A9B5BC;--line:#34414A;--ac:#7CC4C6;--soft:#203A3C}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
-.w{max-width:1080px;margin:auto;padding:0 20px}header{padding:44px 0 20px}h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
-header p{max-width:62ch;color:var(--mut);margin:0 0 8px}a{color:var(--ac)}
-.bar{position:sticky;top:0;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);z-index:2}.row{display:flex;gap:10px;flex-wrap:wrap}
-input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:11px 12px;min-height:46px}input{flex:1 1 260px;min-width:0}select{flex:0 1 auto;max-width:100%}
-.tabs{display:flex;gap:6px;margin-bottom:10px}.tabs button{font:inherit;min-height:44px;padding:8px 16px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;cursor:pointer}.tabs button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--bg);font-weight:600}
-:focus-visible{outline:3px solid var(--ac);outline-offset:2px}#n{color:var(--mut);margin:16px 0 8px}
-ul{list-style:none;margin:0;padding:0}li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
-li h2{font-size:18px;margin:0 0 4px;overflow-wrap:anywhere}li p{margin:0 0 8px;max-width:80ch;overflow-wrap:anywhere}.m{font-size:14px;color:var(--mut);display:flex;gap:4px 16px;flex-wrap:wrap}.pk{background:var(--soft);color:var(--ac);padding:0 8px;border-radius:5px;font-weight:600}
-#more{font:inherit;min-height:46px;padding:10px 20px;border-radius:8px;border:1px solid var(--ac);background:none;color:var(--ac);cursor:pointer;margin:8px 0 30px}footer{border-top:1px solid var(--line);padding:22px 0 50px;color:var(--mut)}
-@media(max-width:560px){.bar{position:static}select{flex:1 1 100%}}
-</style></head><body><div class="w"><header><h1>The Talent Acquisition AI Map</h1><p>Search 1,920 AI skills and 769 open-source projects for recruiters. Every entry links to the person or organisation behind it.</p></header></div>
-<div class="bar"><div class="w"><div class="tabs" role="group" aria-label="What to search"><button id="ts" aria-pressed="true">Skills</button><button id="tr" aria-pressed="false">Projects</button></div>
-<div class="row"><input id="q" type="search" placeholder="Try: boolean, debrief, offer" aria-label="Search"><select id="c" aria-label="Filter"></select><select id="l" aria-label="Licence"><option value="">Any licence</option><option value="1">Licence allows copying</option></select></div></div></div>
-<main class="w"><p id="n" role="status">Loading the map…</p><ul id="o"></ul><button id="more" hidden>Show more</button></main>
-<footer><div class="w">A listing is not a recommendation. Check each project before you use it. <a href="https://github.com/jp39411-afk/talent-acquisition-ai-map">How this was made, credits and corrections</a> · Made by <a href="https://www.linkedin.com/in/jpp39/">James</a></div></footer>
+:root{color-scheme:light;--bg:#fff;--side:#F6F7F6;--ink:#1D262C;--mut:#56626A;--line:#DFE3E2;--ac:#1F5F64;--hov:#F1F5F4;--gr:#F9FAF9;--pl:91%;--pt:24%}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#161C20;--side:#1B2327;--ink:#ECEFF0;--mut:#A6B1B7;--line:#303B41;--ac:#7CC4C6;--hov:#20292E;--gr:#1B2327;--pl:24%;--pt:86%}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}a{color:var(--ac)}
+header{padding:28px 24px 18px;max-width:900px}h1{font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.02em;margin:0 0 10px}header p{font-size:16px;color:var(--mut);margin:0 0 6px;max-width:72ch}
+button,input,select{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--ac);outline-offset:1px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bar input,.bar select,.bar button,.bar .dl{height:38px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:0 10px}.bar input{flex:1 1 240px;min-width:0}.bar select{max-width:230px}.bar button{cursor:pointer}.bar .dl{display:inline-flex;align-items:center;text-decoration:none}
+.tabs{display:flex}.tabs button{border-radius:6px 0 0 6px}.tabs button+button{border-radius:0 6px 6px 0;border-left:0}.tabs [aria-pressed=true]{background:var(--ac);color:var(--bg);border-color:var(--ac);font-weight:600}
+label.s{display:inline-flex;align-items:center;gap:6px;color:var(--mut)}
+.lay{display:grid;grid-template-columns:250px minmax(0,1fr);height:calc(100vh - 59px);min-height:440px}
+nav{background:var(--side);border-right:1px solid var(--line);overflow:auto;padding:12px 10px}nav h2{font-size:13px;color:var(--mut);font-weight:600;margin:4px 8px 6px}
+nav button{display:flex;width:100%;gap:8px;align-items:center;text-align:left;border:0;background:none;padding:7px 8px;border-radius:6px;cursor:pointer}nav button:hover{background:var(--hov)}nav button[aria-pressed=true]{background:var(--line);font-weight:600}nav i{width:10px;height:10px;border-radius:3px;flex:none;background:hsl(var(--h) 45% 50%)}nav span{margin-left:auto;color:var(--mut);font-weight:400;font-variant-numeric:tabular-nums}
+.tw{overflow:auto}table{border-collapse:separate;border-spacing:0;width:100%;min-width:1180px;table-layout:fixed}
+th,td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+thead th{position:sticky;top:0;background:var(--side);z-index:3;padding:0;font-weight:600}thead button{width:100%;border:0;background:none;text-align:left;padding:10px 12px;cursor:pointer;font-weight:600}
+tbody th,thead th:first-child{position:sticky;left:0}tbody th{background:var(--bg);font-weight:600;z-index:1}thead th:first-child{z-index:4}tbody tr:hover>*{background:var(--hov)}
+.g td{background:var(--gr)!important;padding:0;border-right:0}.g button{position:sticky;left:0;display:inline-flex;gap:10px;align-items:center;border:0;background:none;padding:11px 12px;cursor:pointer;font-size:15px;font-weight:600}.g b{display:inline-block;transition:transform .12s}.g [aria-expanded=true] b{transform:rotate(90deg)}.g small{font-size:13px;color:var(--mut);font-weight:400}
+.mr td{border-right:0}.mr button{position:sticky;left:12px;border:0;background:none;color:var(--ac);text-decoration:underline;cursor:pointer;padding:4px 0}
+.p{display:inline-block;background:hsl(var(--h) 55% var(--pl));color:hsl(var(--h) 60% var(--pt));border-radius:5px;padding:2px 8px}.u{display:block;font-weight:400;color:var(--mut);font-size:13px}.e{padding:40px 24px;color:var(--mut);font-size:16px}
+footer{border-top:1px solid var(--line);padding:16px 24px 28px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(min-width:801px){.mob{display:none!important}}
+@media(max-width:800px){header{padding:22px 16px 14px}.bar{padding:10px 16px}.bar input,.bar select,.bar button,.bar .dl{height:44px;font-size:16px}.bar input,.bar select{flex:1 1 100%;max-width:none}label.s{flex:1 1 100%}label.s select{flex:1}
+.lay{display:block;height:auto}nav{display:none}.tw{overflow:visible}table{min-width:0;display:block}thead{display:none}tbody,tr,th,td{display:block;position:static!important;border:0}
+tr.r{border-bottom:1px solid var(--line);padding:12px 16px}tr.r th,tr.r td{padding:2px 0}tr.r th{font-size:17px}tr.r td.d{font-size:15px;padding:4px 0 8px}tr.r td[data-l]:before{content:attr(data-l)": ";color:var(--mut)}.u{display:inline}.u:before{content:" "}.g td{border-bottom:1px solid var(--line)}.g button{width:100%;text-align:left;min-height:48px;padding:11px 16px}.mr button{min-height:44px}.mr td{padding:4px 16px;border-bottom:1px solid var(--line)}}
+</style></head><body>
+<header><h1>Recruiting Skills on GitHub</h1><p>A map of <strong>1,667 AI skills for recruiters</strong>, sorted by hiring stage. See what each one does, who made it and where to get it.</p><p>A skill is a set of instructions you add to an AI assistant such as Claude or Codex, so it can do one recruiting task well.</p></header>
+<div class="bar"><div class="tabs" role="group" aria-label="Table"><button id="ts">Skills</button><button id="tp">Projects</button></div>
+<input id="q" type="search" placeholder="Search by task, tool or author" aria-label="Search">
+<select id="s" class="mob" aria-label="Category"></select><select id="t" aria-label="Task"></select>
+<select id="l" aria-label="Licence"><option value="">Any licence</option><option value="1">Free to copy</option></select>
+<label class="s">Group by <select id="g"></select></label><button id="x"></button><a class="dl" id="dl" download>Download CSV</a></div>
+<div class="lay"><nav id="n" aria-label="Categories"></nav><div class="tw" id="w" tabindex="0" role="region" aria-label="Results table"><p class="e" id="e" role="status">Loading the table…</p><table id="T" hidden><colgroup id="c"></colgroup><thead id="h"></thead></table></div></div>
+<footer>Everything here was made by the authors named in the table. Stages and tasks were assigned automatically, so some will be wrong, and a listing is not a recommendation. <a href="https://github.com/jp39411-afk/talent-acquisition-ai-map">How this was made, credits and corrections</a>. Mapped by <a href="https://www.linkedin.com/in/jpp39/">James</a>, who leads talent acquisition and builds AI tools for recruiters.</footer>
 <script>
-const $=i=>document.getElementById(i);let D,t='skills',k=40;const ok=/^(MIT|Apache|BSD|CC0|Unlicense|ISC)/;
-function el(g,x,c){const e=document.createElement(g);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
-function ln(x,u){const a=el('a',x);if(/^https:\/\/github\.com\//.test(u))a.href=u;return a}
-function opts(){const f=t=='skills'?'stage':'type',s=$('c');s.replaceChildren(new Option(t=='skills'?'All stages':'All types',''));[...new Set(D[t].map(x=>x[f]))].forEach(v=>s.add(new Option(v,v)))}
-function draw(){const w=$('q').value.toLowerCase().split(/\s+/).filter(Boolean),c=$('c').value,l=$('l').value,f=t=='skills'?'stage':'type';
-const r=D[t].filter(x=>(!c||x[f]==c)&&(!l||ok.test(x.licence))&&w.every(q=>((x.name||'')+' '+x.repo+' '+x.desc+' '+x[f]).toLowerCase().includes(q)));
-$('n').textContent=r.length?r.length.toLocaleString('en')+(t=='skills'?' skills':' projects'):'Nothing matches. Try a shorter word or clear a filter.';
-$('o').replaceChildren(...r.slice(0,k).map(x=>{const i=el('li'),h=el('h2');h.append(ln(x.name||x.repo.split('/')[1],x.url));const m=el('div',null,'m');if(x.pick)m.append(el('span','Starter pick','pk'));const b=el('span','By ');b.append(ln(x.author,'https://github.com/'+x.author));m.append(b);
-if(x.name){const p=el('span','In ');p.append(ln(x.repo.split('/')[1],'https://github.com/'+x.repo));m.append(p)}m.append(el('span',x[f]),el('span','Licence: '+x.licence));if(x.stars)m.append(el('span',x.stars+(x.stars==1?' star':' stars')));i.append(h,el('p',x.desc),m);return i}));$('more').hidden=r.length<=k}
-function tab(v){t=v;k=40;$('ts').setAttribute('aria-pressed',v=='skills');$('tr').setAttribute('aria-pressed',v!='skills');opts();draw()}
-$('ts').onclick=()=>tab('skills');$('tr').onclick=()=>tab('repos');['q','c','l'].forEach(i=>$(i).oninput=()=>{k=40;draw()});$('more').onclick=()=>{k+=40;draw()};
-fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;tab('skills')}).catch(()=>{$('n').textContent='The map could not load. Refresh the page, or browse it on GitHub using the link below.'});
+const $=i=>document.getElementById(i),HU=[200,175,265,28,330,145,300,225,45,0,95,215];let D,v='skills',cat='',sk=null,sd=1,open={},more={};
+const V={skills:{k:'stage',cols:[['name','Skill',210],['desc','What it does',360],['stage','Recruiting stage',180],['task','Task',170],['author','Author',150],['works','Works with',115],['licence','Licence',115]],gr:[['stage','Stage'],['task','Task'],['author','Author'],['','Nothing']],all:'All stages',csv:'skills.csv'},
+projects:{k:'type',cols:[['name','Project',210],['desc','What it does',390],['type','Type',180],['author','Author',160],['stars','Stars',75],['licence','Licence',125],['updated','Last updated',120]],gr:[['type','Type'],['author','Author'],['','Nothing']],all:'All types',csv:'projects.csv'}};
+function el(t,x,c){const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+function ln(x,u){const a=el('a',x);if(/^https:\/\/github\.com\//.test(u)){a.href=u;a.target='_blank';a.rel='noopener'}return a}
+const cats=()=>v=='skills'?D.stages:[...new Set(D.projects.map(x=>x.type))],hue=c=>HU[Math.max(0,cats().indexOf(c))%12];
+const pill=c=>{const p=el('span',c,'p');p.style.setProperty('--h',hue(c));return p};
+function rows(nocat){const w=$('q').value.toLowerCase().split(/\s+/).filter(Boolean),t=$('t').value,l=$('l').value,k=V[v].k;
+return D[v].filter(x=>(nocat||!cat||x[k]==cat)&&(nocat||!t||x.task==t)&&(!l||/^(MIT|Apache|BSD|CC0|ISC|Unlicense)/.test(x.licence))&&w.every(q=>x._.includes(q)))}
+function tasks(){const s=$('t'),o=s.value;s.hidden=v!='skills';s.replaceChildren(new Option('All tasks',''));if(v=='skills')[...new Set(D.skills.filter(x=>!cat||x.stage==cat).map(x=>x.task))].forEach(x=>s.add(new Option(x,x)));s.value=[...s.options].some(y=>y.value==o)?o:''}
+function setup(){const c=V[v];$('ts').setAttribute('aria-pressed',v=='skills');$('tp').setAttribute('aria-pressed',v!='skills');$('g').replaceChildren(...c.gr.map(([a,b])=>new Option(b,a)));$('dl').href=c.csv;
+$('s').replaceChildren(new Option(c.all,''),...cats().map(x=>new Option(x,x)));$('c').replaceChildren(...c.cols.map(x=>{const e=el('col');e.style.width=x[2]+'px';return e}));tasks()}
+function side(){const r=rows(1),k=V[v].k,n={};r.forEach(x=>n[x[k]]=(n[x[k]]||0)+1);const b=(t,c,val)=>{const e=el('button');e.setAttribute('aria-pressed',cat==val);if(val){const i=el('i');i.style.setProperty('--h',hue(val));e.append(i)}e.append(t,el('span',c.toLocaleString('en')));e.onclick=()=>pick(val);return e};
+$('n').replaceChildren(el('h2',v=='skills'?'Recruiting stage':'Project type'),b(V[v].all,r.length,''),...cats().map(c=>b(c,n[c]||0,c)));$('s').value=cat}
+function pick(c){cat=c;tasks();open={};more={};draw();$('w').scrollTop=0}
+function row(x){const r=el('tr',null,'r');V[v].cols.forEach(([k,lab])=>{const c=el(k=='name'?'th':'td');if(k=='name'){c.scope='row';c.append(ln(x.name,x.url));if(v=='skills')c.append(el('span','in '+x.repo.split('/')[1],'u'))}
+else if(k=='desc'){c.className='d';c.textContent=x.desc}else{c.dataset.l=lab;if(k=='author'){c.append(ln(x.author,'https://github.com/'+x.user));if(x.author!=x.user)c.append(el('span','@'+x.user,'u'))}else if(k=='stage'||k=='type')c.append(pill(x[k]));else c.textContent=x[k]}r.append(c)});return r}
+function draw(){side();const T=$('T'),C=V[v].cols,r=rows(),by=$('g').value;T.querySelectorAll('tbody').forEach(b=>b.remove());
+const h=el('tr');C.forEach(([k,lab])=>{const t=el('th'),b=el('button',lab+(sk==k?(sd>0?' ↑':' ↓'):''));t.scope='col';t.setAttribute('aria-sort',sk==k?(sd>0?'ascending':'descending'):'none');b.onclick=()=>{if(sk==k)sd=-sd;else{sk=k;sd=k=='stars'||k=='updated'?-1:1}draw()};t.append(b);h.append(t)});$('h').replaceChildren(h);
+T.hidden=!r.length;$('e').hidden=!!r.length;if(!r.length)$('e').textContent='Nothing matches. Try a shorter word, or choose "'+V[v].all+'".';
+if(sk)r.sort((a,b)=>(typeof a[sk]=='number'?a[sk]-b[sk]:String(a[sk]).localeCompare(String(b[sk]),'en',{sensitivity:'base'}))*sd);
+const G=new Map();r.forEach(x=>{const k=by?x[by]:'';G.has(k)?G.get(k).push(x):G.set(k,[x])});let E=[...G];if(by=='author')E.sort((a,b)=>b[1].length-a[1].length);
+const few=E.length<=2,F=document.createDocumentFragment();E.forEach(([k,L],i)=>{const b=el('tbody');let o=by?(open[k]??(few||i<(by=='author'?3:4))):true;if(by){const g=el('tr',null,'g'),d=el('td'),u=el('button');d.colSpan=C.length;u.setAttribute('aria-expanded',o);u.append(el('b','›'),by==V[v].k?pill(k):el('span',k),el('small',L.length+(v=='skills'?' skill':' project')+(L.length==1?'':'s')));u.onclick=()=>{open[k]=!o;draw()};d.append(u);g.append(d);b.append(g)}
+if(o){const m=more[k]||(by&&!few?6:60);L.slice(0,m).forEach(x=>b.append(row(x)));if(L.length>m){const z=el('tr',null,'mr'),d=el('td'),u=el('button','Show '+Math.min(100,L.length-m)+' more');d.colSpan=C.length;u.onclick=()=>{more[k]=m+100;draw()};d.append(u);z.append(d);b.append(z)}}F.append(b)});T.append(F);
+$('x').hidden=!by;const any=E.some(([k],i)=>open[k]??(few||i<4));$('x').textContent=any?'Collapse all':'Expand all';$('x').onclick=()=>{E.forEach(([k])=>open[k]=!any);draw()};
+const p=new URLSearchParams();if(v!='skills')p.set('view',v);if(cat)p.set('category',cat);if($('t').value)p.set('task',$('t').value);if($('q').value)p.set('q',$('q').value);history.replaceState(null,'',p.size?'?'+p:location.pathname)}
+function view(n){v=n;cat='';sk=null;open={};more={};setup();draw()}
+$('ts').onclick=()=>view('skills');$('tp').onclick=()=>view('projects');$('s').onchange=e=>pick(e.target.value);['q','t','l','g'].forEach(i=>$(i).addEventListener(i=='q'?'input':'change',()=>{open={};more={};draw()}));
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;['skills','projects'].forEach(k=>D[k].forEach(x=>x._=[x.name,x.desc,x.stage,x.task,x.type,x.author,x.user,x.repo,x.works].join(' ').toLowerCase()));const p=new URLSearchParams(location.search);if(p.get('view')=='projects')v='projects';setup();if(cats().includes(p.get('category')))cat=p.get('category');tasks();$('t').value=p.get('task')||'';if($('t').selectedIndex<0)$('t').value='';$('q').value=p.get('q')||'';draw()}).catch(()=>{$('e').textContent='The table could not load. Refresh the page, or browse it on GitHub using the link below.'});
 </script></body></html>
