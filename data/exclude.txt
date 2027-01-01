@@ -2,3 +2,13 @@
 #   some-user/some-project
 #   some-user
 # The weekly update removes anything listed here and never adds it back.
+
+# For job seekers or creators, not recruiters
+AbhinavT27/the-lowballer
+LinaMahrouch/hired-in-france
+Metoolok/job-ready-repo-review
+VanessaJaralve/remote-job-safety-check-skill
+benthepythondev00/apec-jobs-scraper-skill
+felipecastro-data/multi-agent-linkedin-profile-review
+the-machine-learner/instahyre-autopilot
+vincelwt/seedviews-skill

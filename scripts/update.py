@@ -19,7 +19,8 @@ MAX_SKILLS_PER_PROJECT = 40    # per run, so one project cannot flood the table
 TOPICS = ['recruiting', 'recruiter', 'recruitment', 'hiring', '"talent acquisition"', 'sourcing candidates', 'interview hiring']
 KINDS = ['claude skills', 'claude code', 'codex skills', 'agent skills', 'claude plugin']
 RECRUITING = re.compile(r'recruit|talent|hiring|staffing|headhunt|sourc(e|er|ing) candidates|interviewer|\bHR\b|human resources', re.I)
-NOT_RECRUITER = re.compile(r'job.?(search|seek|hunt|applica)|career.?ops|your (resume|cv)|tailor|cover letter|interview prep|get hired|land (a|your)|apply (to|for)|auto.?apply|leetcode|for (job|candidates)|portfolio|homework|assignment', re.I)
+NOT_RECRUITER = re.compile(r'job.?(search|seek|hunt|applica)|career.?ops|your (resume|cv)|tailor|cover letter|interview prep|get hired|land (a|your)|apply (to|for)|auto.?apply|leetcode|for (job|candidates)|portfolio|homework|assignment'
+                           r'|job.?ready|remote.?job|negotiat\w* (your|sparring)|salary negotiation|hired.in|international students|autopilot|jobs? (already )?applied|job listing|jobs? scraper|profile.review|career coach|ugc|creators', re.I)
 IN_SKILL = re.compile(r'recruit|talent|hiring|\bhire|candidate|interview|headhunt|resume|\bcv\b|job (desc|post|ad|spec)|boolean|applicant|scorecard|onboard|\bhr\b|human resource|headcount|employer brand|workforce|staffing|offer letter|vacanc', re.I)
 NON_LATIN = re.compile(r'[\u0370-\u1fff\u2e80-\ud7ff\uf900-\ufaff]')
 FOREIGN = re.compile(r'\b(una?|los|las|del|que|con|para|der|die|und|dos|uma|por|est|les|des|pour|avec|untuk|yang|dengan|voor|een)\b', re.I)
@@ -167,6 +168,8 @@ def main():
             name = clean(name or p.split('/')[-2] if '/' in p else name, 80)
             desc = tidy(clean(desc))
             if not name or len(desc) < 25 or len(NON_LATIN.findall(desc)) > 8 or len(FOREIGN.findall(desc)) >= 3:
+                continue
+            if NOT_RECRUITER.search(f'{name} {desc}'):
                 continue
             if not relevant(name, desc) or (len(paths) > 25 and not IN_SKILL.search(f'{name.replace("-", " ")} {desc}')):
                 continue
