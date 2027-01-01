@@ -1,6 +1,6 @@
-# Recruiting Skills on GitHub
+# AI Skills for Recruiters on GitHub
 
-**A map of {{SKILLS}} AI skills for recruiters, sorted by hiring stage. See what each one does, who made it and where to get it.**
+**A directory of {{SKILLS}} Claude and Codex skills, sorted by hiring stage. See what each one does, who made it and where to get it.**
 
 Updated automatically every week. Last checked {{CHECKED}}.
 
