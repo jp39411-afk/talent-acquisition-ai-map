@@ -34,7 +34,7 @@ def get(url, api=True, body=None):
         try:
             req = urllib.request.Request(url, headers=headers, data=json.dumps(body).encode() if body else None)
             with urllib.request.urlopen(req, timeout=30) as r:
-                text = r.read(3_000_000).decode('utf-8', 'replace')
+                text = r.read(40_000_000 if api else 1_000_000).decode('utf-8', 'replace')
             return json.loads(text) if api else text
         except urllib.error.HTTPError as e:
             if e.code in (404, 409, 451):
@@ -118,6 +118,7 @@ def main():
     if len(details) < len(projects) * 0.9:
         sys.exit('GitHub answered for too few projects. Nothing was changed.')
     changed, removed = [], []
+    was = {r: p['updated'] for r, p in projects.items()}
     for repo, d in details.items():
         p = projects[repo]
         if d is None:
@@ -152,7 +153,13 @@ def main():
     same = {(x['name'].lower(), x['desc'][:60].lower()) for x in skills}
     added = 0
     for repo in changed + sorted(new, key=lambda n: -new[n]['stargazers_count'])[:MAX_NEW_PROJECTS]:
-        tree = get(f'https://api.github.com/repos/{repo}/git/trees/HEAD?recursive=1')
+        try:
+            tree = get(f'https://api.github.com/repos/{repo}/git/trees/HEAD?recursive=1')
+        except (OSError, ValueError) as e:  # one bad project must not stop the update
+            print(f'Skipped {repo}: {type(e).__name__}')
+            if repo in projects:
+                projects[repo]['updated'] = was[repo]  # so it is tried again next week
+            continue
         if not tree:
             continue
         files = {t['path'] for t in tree['tree'] if t['type'] == 'blob' and t.get('mode') != '120000'}
