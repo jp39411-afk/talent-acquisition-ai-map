@@ -1,0 +1,4 @@
+# Projects or people to leave out of the map. One per line, for example:
+#   some-user/some-project
+#   some-user
+# The weekly update removes anything listed here and never adds it back.

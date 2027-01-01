@@ -1,6 +1,6 @@
 # Setup and helpers
 
-56 skills. [Back to the map](../README.md)
+56 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Setup, guides and routing (56)
 

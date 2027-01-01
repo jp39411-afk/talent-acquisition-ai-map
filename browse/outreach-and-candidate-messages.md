@@ -1,6 +1,6 @@
 # Outreach and candidate messages
 
-76 skills. [Back to the map](../README.md)
+76 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Rejections and candidate feedback (7)
 

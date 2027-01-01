@@ -1,6 +1,6 @@
 # Interviews and assessment
 
-306 skills. [Back to the map](../README.md)
+306 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Reference and background checks (9)
 

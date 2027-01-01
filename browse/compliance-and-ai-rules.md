@@ -1,6 +1,6 @@
 # Compliance and AI rules
 
-88 skills. [Back to the map](../README.md)
+88 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## AI hiring rules and bias (23)
 

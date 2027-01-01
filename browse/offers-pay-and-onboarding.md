@@ -1,6 +1,6 @@
 # Offers, pay and onboarding
 
-161 skills. [Back to the map](../README.md)
+161 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Offers and closing (36)
 

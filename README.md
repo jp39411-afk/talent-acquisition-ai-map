@@ -2,6 +2,8 @@
 
 **A map of 1,667 AI skills for recruiters, sorted by hiring stage. See what each one does, who made it and where to get it.**
 
+Updated automatically every week. Last checked 1 January 2027.
+
 ### [Open the searchable table →](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
 
 [![The table, with skills grouped by recruiting stage](docs/preview.png)](https://jp39411-afk.github.io/talent-acquisition-ai-map/)
@@ -9,6 +11,8 @@
 I lead talent acquisition and build AI tools in my spare time. Useful AI skills for recruiters are scattered across GitHub, and hard to find unless you already know what to search for. So I mapped them.
 
 Everything here was made by other people. The map links to **731 authors and organisations**, and [every one is credited](CREDITS.md). If something helps you, star the original project.
+
+> **Use at your own risk.** I didn't make these tools and haven't tested them all. Check any tool before you download, install or run it. I'm not responsible for problems they cause. [Read the full disclaimer](DISCLAIMER.md).
 
 ## Browse by stage
 
@@ -27,7 +31,7 @@ Everything here was made by other people. The map links to **731 authors and org
 | [Wider HR and people](browse/wider-hr-and-people.md) | HR work beyond hiring | 299 |
 | [Setup and helpers](browse/setup-and-helpers.md) | Set up a skill pack and find your way around | 56 |
 
-The map also lists 757 open-source [projects by type](browse/projects.md), including the collections these skills come from: Analytics and reporting (158) · AI recruiting app (218) · Guides, templates and resources (20) · Recruiting or CV tool (47) · Job board or portal (22) · ATS or HR system (59).
+The map also lists 757 open-source [projects by type](browse/projects.md), including the collections these skills come from: AI recruiting app (218) · Analytics and reporting (158) · ATS or HR system (59) · Recruiting or CV tool (47) · Job board or portal (22) · Guides, templates and resources (20).
 
 ## Ten to start with
 
@@ -57,6 +61,8 @@ A **skill** is a set of written instructions that teaches an AI assistant, such 
 ## How I made it
 
 I searched GitHub in December 2026 for "talent acquisition", plus 35 searches for recruiting and HR skills, using Claude Code to collect and sort the results. I left out empty repositories, personal portfolios, skills that have nothing to do with hiring or HR, and copies I could identify.
+
+**How it stays up to date:** every Monday, an automatic check refreshes stars and licences, adds new English-language skills it finds, and removes projects that have been deleted. I don't review each new entry before it appears.
 
 **Please know:**
 

@@ -1,6 +1,6 @@
 # Recruiting analytics and reporting
 
-49 skills. [Back to the map](../README.md)
+49 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Hiring funnel and pipeline (36)
 

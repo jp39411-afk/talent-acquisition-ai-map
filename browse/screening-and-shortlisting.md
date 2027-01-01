@@ -1,6 +1,6 @@
 # Screening and shortlisting
 
-124 skills. [Back to the map](../README.md)
+124 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Resume parsing and summaries (15)
 

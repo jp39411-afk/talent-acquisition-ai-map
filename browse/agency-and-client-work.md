@@ -1,6 +1,6 @@
 # Agency and client work
 
-121 skills. [Back to the map](../README.md)
+121 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Winning clients (48)
 

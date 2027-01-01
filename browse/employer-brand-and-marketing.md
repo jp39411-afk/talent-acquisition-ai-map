@@ -1,6 +1,6 @@
 # Employer brand and marketing
 
-63 skills. [Back to the map](../README.md)
+63 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Employer brand and careers pages (17)
 

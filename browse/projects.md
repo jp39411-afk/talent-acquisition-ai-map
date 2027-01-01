@@ -1,6 +1,6 @@
 # Projects by type
 
-[Back to the map](../README.md)
+[Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## AI skill collection (233)
 

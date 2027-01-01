@@ -1,6 +1,6 @@
 # Wider HR and people
 
-299 skills. [Back to the map](../README.md)
+299 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Diversity and inclusion (3)
 

@@ -1,6 +1,6 @@
 # Role intake and job ads
 
-109 skills. [Back to the map](../README.md)
+109 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Job descriptions and ads (51)
 

@@ -1,6 +1,6 @@
 # Sourcing and talent mapping
 
-215 skills. [Back to the map](../README.md)
+215 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Boolean and X-ray search (8)
 
