@@ -1,14 +1,14 @@
 # Recruiting analytics and reporting
 
-49 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+51 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
-## Hiring funnel and pipeline (36)
+## Hiring funnel and pipeline (38)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
 | [Talent one funnel](https://github.com/onepromptman/Talent-One/blob/HEAD/skills/talent-one-funnel/SKILL.md) | Diagnose a hiring funnel: compute every stage conversion from the counts by script, compare each transition with a benchmark range, name the one broken transition (or say there is no single bottleneck), recommend an… | [OnePromptMan](https://github.com/onepromptman) | Claude | MIT |
 | [Compliance tracker](https://github.com/DilipAgrawat/ta-agent/blob/HEAD/ta-agent/skills/compliance-tracker/SKILL.md) | Keeps temp and contract workers compliant: tracks registrations, certifications, checks, visas and right-to-work expiry dates, reminds workers at 60, 30 and 7 days, and blocks shift offers for anyone with an expired required item. | [FaastGrow](https://github.com/DilipAgrawat) | Claude | MIT |
-| [Hiring retrospective](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/hiring-retrospective/SKILL.md) | Run a blameless retrospective on a finished, stalled or reset search: compare the written requirements with who was hired and who was interviewed, then read interview signal, the funnel and the timeline. | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC BY-SA-4.0 |
+| [Hiring retrospective](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/hiring-retrospective/SKILL.md) | Run a blameless retrospective on a finished, stalled or reset search: compare the written requirements with who was hired and who was interviewed, then read interview signal, the funnel and the timeline. | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC-BY-SA-4.0 |
 | [Pipeline analyst](https://github.com/we-are-move/claude-ta-hiring-stack/blob/HEAD/plugins/ta-hiring-stack/skills/pipeline-analyst/SKILL.md) | Cleans and analyses an ATS export: triages who needs action now (stale candidates, feedback owed by hiring managers, open offers), then maps the hiring funnel stage by stage to show where candidates drop off and why, by… | [Move](https://github.com/we-are-move) | Claude | MIT |
 | [Immigration case coordinator](https://github.com/sara-hamza/people-ops-claude/blob/HEAD/plugins/people-ops/skills/immigration-case-coordinator/SKILL.md) | Coordinates employer-sponsored visa and work-permit cases in any country — case tracker, document checklist built only from the adviser's or official checklist, expiry and right-to-work recheck monitoring, employee update… | [sara-hamza](https://github.com/sara-hamza) | Claude | MIT |
 | [Recruiting pipeline review](https://github.com/sara-hamza/people-ops-claude/blob/HEAD/plugins/people-ops/skills/recruiting-pipeline-review/SKILL.md) | Analyses an applicant tracking system (ATS) export to show funnel counts, stage-to-stage conversion, time in stage, time to fill, source effectiveness and stalled requisitions, with small-group suppression for any… | [sara-hamza](https://github.com/sara-hamza) | Claude | MIT |
@@ -42,6 +42,8 @@
 | [Recruitment ops run](https://github.com/chubbyguan/chubby-recruitment-ops/blob/HEAD/plugins/chubby-recruitment-ops/skills/recruitment-ops-run/SKILL.md) | Operate an initialized social recruitment workflow through strictly separated quick, scheduled, and maintenance execution profiles for campaign execution, mailbox applications, idempotent deduplication, job matching… | [Chubby](https://github.com/chubbyguan) | Claude + Codex | MIT |
 | [Rp pipeline](https://github.com/andrew-shwetzer/recruiter-plugin/blob/HEAD/skills/rp-pipeline/SKILL.md) | Cat ~/.recruiter-skills/config.yaml 2/dev/null echo "NO CONFIG" | [Talent Signals](https://github.com/andrew-shwetzer) | Claude | Proprietary |
 | [Startup growth tracker](https://github.com/crustdata/skills/blob/HEAD/skills/startup-growth-tracker/SKILL.md) | Startup growth tracker for investors and deal sourcing: a sector (in plain words) or a city plus a funding stage in, a ranked chart of the fastest-growing startups by 6-month headcount growth out. | [Crustdata](https://github.com/crustdata) | Claude + Codex | MIT |
+| [ATS playbook](https://github.com/semantius/ats-playbook/blob/HEAD/SKILL.md) | Build a free Applicant Tracking System (ATS) module on Semantius. | [Semantius](https://github.com/semantius) | Claude | MIT |
+| [Hiring funnel metrics](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/hiring-funnel-metrics/SKILL.md) | Measures a hiring process with clear definitions for time to hire, time to fill, stage pass-through rates, offer acceptance, source of hire, candidate experience and early quality of hire, and checks stage outcomes across… | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |
 
 ## Dashboards and people reports (13)
 

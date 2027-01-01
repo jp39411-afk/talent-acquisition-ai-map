@@ -1,6 +1,6 @@
 # Screening and shortlisting
 
-124 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+125 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Resume parsing and summaries (15)
 
@@ -22,7 +22,7 @@
 | [Rp verify](https://github.com/andrew-shwetzer/recruiter-plugin/blob/HEAD/skills/rp-verify/SKILL.md) | The user invokes: /rp-verify candidate name (--resume path) (--refs " name, email; name, email") | [Talent Signals](https://github.com/andrew-shwetzer) | Claude | Proprietary |
 | [Worker profile normalizer](https://github.com/a1e99/a1ex-Claude-code-hr-recruitment-ai-skills-professional-hr-pack-11/blob/HEAD/skills/worker-profile-normalizer/SKILL.md) | Skill ID: worker-profile-normalizer | [a1ex](https://github.com/a1e99) | Claude | MIT |
 
-## Screening and shortlists (109)
+## Screening and shortlists (110)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -34,8 +34,8 @@
 | [Process applicants](https://github.com/DilipAgrawat/ta-agent/blob/HEAD/ta-agent/skills/process-applicants/SKILL.md) | Handles inbound job applications end to end: collects new applications from the inbox, job-board notifications, the ATS or a dropped folder of CVs, matches each to the right job, removes duplicates, saves the candidate… | [FaastGrow](https://github.com/DilipAgrawat) | Claude | MIT |
 | [Screen resumes](https://github.com/DilipAgrawat/ta-agent/blob/HEAD/ta-agent/skills/screen-resumes/SKILL.md) | Turns a pile of CVs or applicants into a ranked, evidence-backed shortlist: parses each CV into a clean candidate record, applies knock-out checks, scores each person against the job brief with quoted evidence, writes… | [FaastGrow](https://github.com/DilipAgrawat) | Claude | MIT |
 | [Screening call](https://github.com/DilipAgrawat/ta-agent/blob/HEAD/ta-agent/skills/screening-call/SKILL.md) | Runs the recruiter's screening calls: books them (calendar or proposed times), builds a short tailored question script from the candidate's scorecard gaps and motivations, and turns a transcript or rough notes into a clean… | [FaastGrow](https://github.com/DilipAgrawat) | Claude | MIT |
-| [Candidate assessment](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/candidate-assessment/SKILL.md) | Read one candidate against a role-requirements profile, axis by axis, from whatever evidence exists (a full file, one resume, a screen transcript, or a single paragraph). | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC BY-SA-4.0 |
-| [Candidate ranking](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/candidate-ranking/SKILL.md) | Rank a list of candidates for one role into a short slate for the person who decides (a hiring manager, client or panel): engagement gates first, then fit, track record, vetting and location in strict order, with a reason, a… | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC BY-SA-4.0 |
+| [Candidate assessment](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/candidate-assessment/SKILL.md) | Read one candidate against a role-requirements profile, axis by axis, from whatever evidence exists (a full file, one resume, a screen transcript, or a single paragraph). | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC-BY-SA-4.0 |
+| [Candidate ranking](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/candidate-ranking/SKILL.md) | Rank a list of candidates for one role into a short slate for the person who decides (a hiring manager, client or panel): engagement gates first, then fit, track record, vetting and location in strict order, with a reason, a… | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC-BY-SA-4.0 |
 | [Shortlist builder](https://github.com/we-are-move/claude-ta-hiring-stack/blob/HEAD/plugins/ta-hiring-stack/skills/shortlist-builder/SKILL.md) | Turns a batch of candidate CVs or profiles into an evidence-based shortlist mapped to the intake brief or calibration record: every must-have checked against quoted evidence, each candidate matched to a calibration… | [Move](https://github.com/we-are-move) | Claude | MIT |
 | [Leave triage](https://github.com/sara-hamza/people-ops-claude/blob/HEAD/plugins/people-ops/skills/leave-triage/SKILL.md) | Triages leave questions and cases (annual, sick, parental, carer's, bereavement, jury, long service, unpaid, family/domestic violence, medical or disability-related leave and accommodations), identifying which leave types… | [sara-hamza](https://github.com/sara-hamza) | Claude | MIT |
 | [Screen candidates](https://github.com/shikhar58/repo-aware-hiring/blob/HEAD/skills/screen-candidates/SKILL.md) | Screen a folder of software engineer CVs against an approved, repo-grounded rubric and produce a ranked shortlist report with evidence-cited strengths, gaps and interview probes. | [Shikhar Nilabh](https://github.com/shikhar58) | Claude + Codex | MIT |
@@ -135,3 +135,4 @@
 | [Talent role fit assessor](https://github.com/CHENG-pro/talent-role-fit-assessor/blob/HEAD/SKILL.md) | Evidence-traceable assessment of how well an employee fits a role | [CHENG-pro](https://github.com/CHENG-pro) | Claude | Not stated |
 | [Track applications](https://github.com/Himalayas-App/himalayas-plugin/blob/HEAD/skills/track-applications/SKILL.md) | Keep the user's Himalayas application tracker current and handle messages from companies, covering saving jobs, moving them through applied, interviewing, negotiation and hired, recording outcomes, reviewing what needs… | [Himalayas](https://github.com/Himalayas-App) | Claude + Codex | MIT |
 | [Triage data quality](https://github.com/alluvoai/ki-plugin-personaldienstleister/blob/HEAD/plugins/alluvo/skills/triage-data-quality/SKILL.md) | Finds and sorts data quality issues in staffing records (German) | [alluvo](https://github.com/alluvoai) | Claude + Codex | Proprietary |
+| [Amberx screen](https://github.com/codypham01/AmberX_v2.0/blob/HEAD/.claude/skills/amberx-screen/SKILL.md) | Run the AmberX recruiting workflow for one job requisition - intake with the hiring manager, JD check, criteria the recruiter approves, CV screening (PDF, DOCX, TXT, MD, scans via OCR, folders, ZIP) behind a Privacy Gate… | [codypham01](https://github.com/codypham01) | Claude | Not stated |

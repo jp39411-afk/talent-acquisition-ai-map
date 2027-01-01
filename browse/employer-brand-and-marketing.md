@@ -1,6 +1,6 @@
 # Employer brand and marketing
 
-63 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+64 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Employer brand and careers pages (17)
 
@@ -24,7 +24,7 @@
 | [Peer claims mapper](https://github.com/polar-bear-org/claude-skills/blob/HEAD/packs/employer-branding-pack/skills/peer-claims-mapper/SKILL.md) | Maps the claims on peer firms' careers pages and job ads into table stakes versus rare and specific, so your employer brand avoids the noise everyone makes, part of the Employer Branding Pack by 90n. | [90n](https://github.com/polar-bear-org) | Claude | See repo |
 | [Recruit employer](https://github.com/zubair-trabzada/ai-recruiter-claude/blob/HEAD/skills/recruit-employer/SKILL.md) | Employer Brand Audit — Glassdoor/Indeed review analysis, LinkedIn company page assessment, career site evaluation, employee testimonials, competitiveness vs other employers | [Zubair Trabzada](https://github.com/zubair-trabzada) | Claude | MIT |
 
-## LinkedIn and social posts (46)
+## LinkedIn and social posts (47)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -74,3 +74,4 @@
 | [Recruiter post call](https://github.com/nexus-digital-skills/recruiter-post-call/blob/HEAD/skills/recruiter-post-call/SKILL.md) | Use after any recruiter call (candidate or client) to update the CRM, add action items to the to-do list, book the next call and draft a recap email, from a recording, transcript or voice note. | [Nexus Digital](https://github.com/nexus-digital-skills) | Claude | MIT |
 | [Start LinkedIn about section](https://github.com/polar-bear-org/claude-skills/blob/HEAD/packs/new-founders-pack/skills/start-linkedin-about-section/SKILL.md) | Writes your LinkedIn About Section for buyers and not recruiters, with the two opening lines that show before "see more", the buyer's situation, how you work, two proofs you may share and one plain way to start a conversation. | [90n](https://github.com/polar-bear-org) | Claude | See repo |
 | [Write note](https://github.com/InstaffoGmbH/instaffo-mcp-skills/blob/HEAD/plugins/instaffo-recruiting/skills/write-note/SKILL.md) | Drafts an internal Instaffo team note with a verdict for one application from the call notes, and posts it after approval. | [Instaffo GmbH](https://github.com/InstaffoGmbH) | Claude + Codex | MIT |
+| [Seedviews](https://github.com/vincelwt/seedviews-skill/blob/HEAD/SKILL.md) | Recruit real UGC creators to film an app and post it on their own TikTok or Instagram accounts, then get views, cost per 1,000 views and the video files back. | [vincelwt](https://github.com/vincelwt) | Claude | Not stated |

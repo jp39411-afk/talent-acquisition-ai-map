@@ -1,8 +1,8 @@
 # Compliance and AI rules
 
-88 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+89 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
-## AI hiring rules and bias (23)
+## AI hiring rules and bias (24)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@
 | [HR AI governance](https://github.com/tuanductran/hr-skills/blob/HEAD/skills/hr-ai-governance/SKILL.md) | Help HR and compliance teams govern the responsible use of AI in HR processes, including hiring algorithms, monitoring tools, and policy design. | [Tuan Duc Tran](https://github.com/tuanductran) | Claude + Codex | MIT |
 | [Hiring start](https://github.com/onittindwani-ai/ai-hiring-system/blob/HEAD/.claude/skills/hiring-start/SKILL.md) | First run of the AI Hiring System. Sets up the browser, researches the company from its name and website, confirms what it learned in a few lines, and suggests at most four real hiring moves. | [Onit Tindwani](https://github.com/onittindwani-ai) | Claude + Codex | MIT |
 | [Review quality check](https://github.com/windmill-dev/hr-skills/blob/HEAD/skills/review-quality-check/SKILL.md) | Audit a draft performance review for bias, vagueness, and rating mismatches, with line-level fixes. | [Windmill](https://github.com/windmill-dev) | Claude + Codex | MIT |
+| [Job ad bias review](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/job-ad-bias-review/SKILL.md) | Reviews a job ad or application form line by line for wording and requirements that shut out qualified people, such as inflated requirements, age or gender coded words, needless physical or language demands, salary history… | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |
 
 ## Data privacy (18)
 

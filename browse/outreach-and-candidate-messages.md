@@ -1,8 +1,8 @@
 # Outreach and candidate messages
 
-76 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+78 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
-## Rejections and candidate feedback (7)
+## Rejections and candidate feedback (8)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -13,8 +13,9 @@
 | [Citation grounding](https://github.com/annawzhang/pm-hr-skills/blob/HEAD/skills/citation-grounding/SKILL.md) | Makes an agent cite checkable evidence or decline to answer | [张文婧 (Anna Zhang)](https://github.com/annawzhang) | Claude | MIT |
 | [Recruit rejection email](https://github.com/polar-bear-org/claude-skills/blob/HEAD/packs/ai-for-recruiting-pack/skills/recruit-rejection-email/SKILL.md) | Drafts rejection messages per stage (application, screen, final) with feedback lines drawn only from the documented criteria, a short phone script for finalists and a calm reply to a hostile response. | [90n](https://github.com/polar-bear-org) | Claude | See repo |
 | [Rejection writer](https://github.com/jamalbe05/talent-acquisition-os/blob/HEAD/skills/rejection-writer/SKILL.md) | Writes candidate rejection messages matched to how far the person got (didn't meet a stated requirement, reviewed and not moving forward, interviewed, final stage, internal candidate), naming the one specific reason from the… | [jamalbe05](https://github.com/jamalbe05) | Claude + Codex | CC BY-NC (non-commercial) |
+| [Candidate rejection messages](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/candidate-rejection-messages/SKILL.md) | Writes respectful, prompt candidate updates and rejection messages for each stage of hiring, from application to final interview, plus how to give useful feedback safely, handle a candidate who asks why, and close out a role… | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |
 
-## Outreach and follow-ups (69)
+## Outreach and follow-ups (70)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -38,7 +39,7 @@
 | [Candidate outreach](https://github.com/DilipAgrawat/ta-agent/blob/HEAD/ta-agent/skills/candidate-outreach/SKILL.md) | Writes short, personal first messages to candidates plus a 3-step follow-up sequence, gets one batch approval, sends the emails itself (and LinkedIn messages through HeyReach or Aimfox if the user connected one; otherwise… | [FaastGrow](https://github.com/DilipAgrawat) | Claude | MIT |
 | [Candidate updates](https://github.com/DilipAgrawat/ta-agent/blob/HEAD/ta-agent/skills/candidate-updates/SKILL.md) | Keeps every candidate informed so nobody is ghosted: writes kind, specific rejections and honest status updates, answers "any update?" emails from the pipeline, finds people who've been left waiting too long, and sends it… | [FaastGrow](https://github.com/DilipAgrawat) | Claude | MIT |
 | [Write outreach](https://github.com/DilipAgrawat/ta-agent/blob/HEAD/ta-agent/skills/write-outreach/SKILL.md) | (TA Agent · Win clients department; outreach to CLIENTS and prospects such as hiring managers, not to candidates, which is candidate-outreach) Writes a recruiter's outreach from a chosen offer - a cold email sequence (3-4… | [FaastGrow](https://github.com/DilipAgrawat) | Claude | MIT |
-| [Candidate outreach](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/candidate-outreach/SKILL.md) | Draft one cold outreach (an initial message and one follow-up) for one candidate, or decide not to contact them. | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC BY-SA-4.0 |
+| [Candidate outreach](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/candidate-outreach/SKILL.md) | Draft one cold outreach (an initial message and one follow-up) for one candidate, or decide not to contact them. | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC-BY-SA-4.0 |
 | [Candidate outreach writer](https://github.com/we-are-move/claude-ta-hiring-stack/blob/HEAD/plugins/ta-hiring-stack/skills/candidate-outreach-writer/SKILL.md) | The Talent Persuasion Framework: turns a hiring manager intake transcript into a complete candidate outreach campaign — a four-touch email sequence plus a LinkedIn DM — delivered as a branded Word document. | [Move](https://github.com/we-are-move) | Claude | MIT |
 | [Outreach intelligence](https://github.com/we-are-move/claude-ta-hiring-stack/blob/HEAD/plugins/ta-hiring-stack/skills/outreach-intelligence/SKILL.md) | Turns candidate outreach responses into market intelligence, the way sales teams run win/loss analysis: codes every decline by reason (pay, flexibility, scope, company, message, timing, not looking, already committed)… | [Move](https://github.com/we-are-move) | Claude | MIT |
 | [HR communications](https://github.com/sara-hamza/people-ops-claude/blob/HEAD/plugins/people-ops/skills/hr-communications/SKILL.md) | Drafts HR announcements, emails, letters, manager talking points, FAQs and communication plans — policy changes, benefits enrolment, org changes, training reminders, return-to-office, layoffs and restructures, and condolence… | [sara-hamza](https://github.com/sara-hamza) | Claude | MIT |
@@ -87,3 +88,4 @@
 | [Warm follow up](https://github.com/kith-contact/recruiting-skills/blob/HEAD/skills/warm-follow-up/SKILL.md) | Follow up with the people who comment on, react to, or view the profile behind your LinkedIn posts. Collects them, judges fit, drafts a short first message, waits for approval, then sends by copy and paste, HeyReach or Crispy. | [Kith](https://github.com/kith-contact) | Claude | MIT |
 | [Write outreach](https://github.com/DilipAgrawat/recruiter-bd-engine/blob/HEAD/.claude/skills/write-outreach/SKILL.md) | Writes a recruiter's outreach from a chosen offer - a cold email sequence (3-4 emails), LinkedIn connection note and follow-up messages, a call opener, switchboard line and voicemail, plus a day-by-day schedule - in the… | [FaastGrow](https://github.com/DilipAgrawat) | Claude + Codex | MIT |
 | [Zero slop email](https://github.com/KrishnaShuk/outbound-kit/blob/HEAD/skills/zero-slop-email/SKILL.md) | Use when the user wants to write short ( 70 words), signal-based B2B cold emails and 2-step follow-ups grounded in real LinkedIn profile, company, and hiring context, eliminating placeholder templates and AI tells. | [Krishna Shukla](https://github.com/KrishnaShuk) | Claude | MIT |
+| [Outreach](https://github.com/the-machine-learner/instahyre-autopilot/blob/HEAD/.claude/skills/outreach/SKILL.md) | Contact the recruiters of jobs already applied to, with a LinkedIn note and an email draft. | [the-machine-learner](https://github.com/the-machine-learner) | Claude | Not stated |

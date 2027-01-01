@@ -1,8 +1,8 @@
 # Offers, pay and onboarding
 
-161 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+167 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
-## Offers and closing (36)
+## Offers and closing (39)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -42,8 +42,11 @@
 | [Start checklist](https://github.com/BilalMoreno92/hr-team-plugins/blob/HEAD/plugins/offers-and-starts/skills/start-checklist/SKILL.md) | Builds the pre-start checklist for one accepted hire from the offer details, start date and work model, and returns dated tasks with owners for contract and paperwork, right-to-work check, payroll and benefits setup… | [bilalmoreno92](https://github.com/BilalMoreno92) | Claude | MIT |
 | [Start dependencies](https://github.com/BilalMoreno92/hr-team-plugins/blob/HEAD/plugins/international-hiring/skills/start-dependencies/SKILL.md) | Lists the cross-border blockers that must clear before one international hire can start, from the location brief, offer and chosen hiring model, and returns a dependency tracker for work permits or visas, employer of record… | [bilalmoreno92](https://github.com/BilalMoreno92) | Claude | MIT |
 | [Welcome pack](https://github.com/BilalMoreno92/hr-team-plugins/blob/HEAD/plugins/onboarding/skills/welcome-pack/SKILL.md) | Writes a welcome pack for one new hire from offer details, team notes or a first-day plan, and returns a pre-start welcome email from the manager or a founder plus a welcome guide covering the company, the team, who's who… | [bilalmoreno92](https://github.com/BilalMoreno92) | Claude | MIT |
+| [Candidate offer](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/candidate-offer/SKILL.md) | Take one finalist for one role from the decision to offer to their answer: pre-close what they need and what has changed, check the draft offer against what was agreed and approved, plan the offer call, prepare for asks and… | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC-BY-SA-4.0 |
+| [Offer letter drafter](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/offer-letter-drafter/SKILL.md) | Prepares a job offer from the hiring decision, covering the approval check, a verbal offer call plan, and a written offer letter with pay, start date, conditions, deadline and what is or is not part of the contract, flagged… | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |
+| [Remote job safety check](https://github.com/VanessaJaralve/remote-job-safety-check-skill/blob/HEAD/SKILL.md) | Audit any remote job listing, recruiter message, or freelance offer for scam red flags and real-life work-fit (hours, timezone overlap, hidden meeting load, location eligibility, and pay clarity). | [VanessaJaralve](https://github.com/VanessaJaralve) | Claude | MIT |
 
-## Onboarding (87)
+## Onboarding (88)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -134,8 +137,9 @@
 | [Week one designer](https://github.com/polar-bear-org/claude-skills/blob/HEAD/packs/onboarding-pack/skills/week-one-designer/SKILL.md) | Designs the new joiner's first week: the pre-booked meetings, who they meet and why, and a day one that works, part of the Onboarding Pack by 90n and Terry Mattheoyianni. | [90n](https://github.com/polar-bear-org) | Claude | See repo |
 | [Welcome brief writer](https://github.com/polar-bear-org/claude-skills/blob/HEAD/packs/onboarding-pack/skills/welcome-brief-writer/SKILL.md) | Writes the cultural brief a new joiner receives a few days before starting, and choreographs the congratulations moment right after they accept, part of the Onboarding Pack by 90n and Terry Mattheoyianni. | [90n](https://github.com/polar-bear-org) | Claude | See repo |
 | [Welcome pack designer](https://github.com/polar-bear-org/claude-skills/blob/HEAD/packs/onboarding-pack/skills/welcome-pack-designer/SKILL.md) | Designs the welcome pack a new joiner finds on their desk or doorstep, part of the Onboarding Pack by 90n and Terry Mattheoyianni. | [90n](https://github.com/polar-bear-org) | Claude | See repo |
+| [Onboarding plan builder](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/onboarding-plan-builder/SKILL.md) | Builds a new hire onboarding plan from offer acceptance through the first 90 days, with the pre-start checklist, a first-day schedule, a first-week plan, 30, 60 and 90 day goals tied to the role scorecard, a buddy, check-ins… | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |
 
-## Pay and benefits (38)
+## Pay and benefits (40)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -177,3 +181,5 @@
 | [Talent context pack](https://github.com/jamalbe05/talent-acquisition-os/blob/HEAD/skills/talent-context-pack/SKILL.md) | Builds and maintains the single role context file that every hiring document reads from (requirements, one pay range compared with the market, market supply and competitors, search language, target profiles, ranked channels… | [jamalbe05](https://github.com/jamalbe05) | Claude + Codex | CC BY-NC (non-commercial) |
 | [Tom](https://github.com/ShadowGaoxing/tom-hr-skill/blob/HEAD/SKILL.md) | Broad HR expert pack: planning, recruiting, training, performance, pay, employee relations and organisation development | [OpenClaw Community](https://github.com/ShadowGaoxing) | Claude | MIT |
 | [UK sick pay check](https://github.com/hollyhr/uk-hr-skills/blob/HEAD/skills/uk-sick-pay-check/SKILL.md) | Works out UK Statutory Sick Pay (SSP) with a tested script, on the rules in force on the days someone was off, including the changes on 6 April 2026 - paid from the first day, no lower earnings limit, and 80% of earnings for… | [HollyHR](https://github.com/hollyhr) | Claude + Codex | MIT |
+| [The lowballer](https://github.com/AbhinavT27/the-lowballer/blob/HEAD/SKILL.md) | Salary negotiation sparring partner. A recruiter persona named Dale with a hidden budget, a secret walk-away number and real pressure tactics spars with you round by round, then the debrief reveals his budget, the money you… | [AbhinavT27](https://github.com/AbhinavT27) | Claude | MIT |
+| [Salary range builder](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/salary-range-builder/SKILL.md) | Sets a pay range for a role from market data and internal pay, with a midpoint, a min and max, a rule for where new hires land, a check against what current staff in similar roles earn, and notes on pay transparency rules… | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |

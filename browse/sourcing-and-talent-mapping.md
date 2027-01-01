@@ -1,6 +1,6 @@
 # Sourcing and talent mapping
 
-215 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+218 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Boolean and X-ray search (8)
 
@@ -58,7 +58,7 @@
 | [Talent pool rediscovery](https://github.com/jamalbe05/talent-acquisition-os/blob/HEAD/skills/talent-pool-rediscovery/SKILL.md) | Turns a talent pool or ATS export into a warm talent engine for a newly opened role, before external sourcing. | [jamalbe05](https://github.com/jamalbe05) | Claude + Codex | CC BY-NC (non-commercial) |
 | [Talent supply sizing](https://github.com/jamalbe05/talent-acquisition-os/blob/HEAD/skills/talent-supply-sizing/SKILL.md) | Estimates how many people could realistically do a role in the target market, and how much of that estimate you can actually prove. | [jamalbe05](https://github.com/jamalbe05) | Claude + Codex | CC BY-NC (non-commercial) |
 
-## Finding candidates (169)
+## Finding candidates (172)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -231,3 +231,6 @@
 | [Workflow handover check](https://github.com/jamalbe05/talent-acquisition-os/blob/HEAD/skills/workflow-handover-check/SKILL.md) | Documents and proves the recruiting workflows, sheets and automations one person runs before they pass to someone else (a recruiter leaving, a role changing, a contractor finishing). | [jamalbe05](https://github.com/jamalbe05) | Claude + Codex | CC BY-NC (non-commercial) |
 | [Workplace fairness sg](https://github.com/adamriofc/singapore-business-agent-skills/blob/HEAD/hr-sg/skills/workplace-fairness-sg/SKILL.md) | Audit recruitment ads and HR policies against Singapore Workplace Fairness Legislation (WFA) and TAFEP Tripartite Guidelines across 5 protected characteristics. | [adamriofc](https://github.com/adamriofc) | Claude | AGPL-3.0 |
 | [人才校招·通道](https://github.com/JennyCC567/agent_skills/blob/HEAD/%E4%BA%BA%E6%89%8D%E6%A0%A1%E6%8B%9B%C2%B7%E9%80%9A%E9%81%93/SKILL.md) | Campus recruiting programme management at around 1,000 hires a year | [JennyCC567](https://github.com/JennyCC567) | Claude | Not stated |
+| [Candidate sourcing](https://github.com/Pairwise-Technologies/recruiting-skills/blob/HEAD/skills/candidate-sourcing/SKILL.md) | Plan where one role's candidates are and how to find them: evidence to search for, ranked channels (past applicants first), a market map, broad and narrow search strings, calibration and stop rules, then a short prospect… | [Pairwise-Technologies](https://github.com/Pairwise-Technologies) | Claude + Codex | CC-BY-SA-4.0 |
+| [LinkedIn review](https://github.com/felipecastro-data/multi-agent-linkedin-profile-review/blob/HEAD/.claude/skills/linkedin-review/SKILL.md) | Run Felipe's multi-agent LinkedIn and career review (scraper → recruiter + career coach in parallel → synthesis) and publish it to the LinkedIn Review web app on Google Apps Script. | [Felipe Castro](https://github.com/felipecastro-data) | Claude | MIT |
+| [Candidate sourcing outreach](https://github.com/asimcreative/hr-recruiting-skills/blob/HEAD/skills/candidate-sourcing-outreach/SKILL.md) | Plans where to find candidates for a role, builds search strings for professional networks and job sites, and writes short, personal outreach messages and one polite follow-up that respect consent, privacy law and platform rules. | [Muhammad Asim Saleem](https://github.com/asimcreative) | Claude | MIT |

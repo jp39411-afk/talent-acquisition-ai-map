@@ -1,6 +1,6 @@
 # Wider HR and people
 
-299 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
+301 skills. [Back to the map](../README.md) · [Use at your own risk](../DISCLAIMER.md)
 
 ## Diversity and inclusion (3)
 
@@ -249,7 +249,7 @@
 | [Offboarding checkliste](https://github.com/Flissel/vibemind-hr-skills/blob/HEAD/skills/offboarding-checkliste/SKILL.md) | Offboarding-Checkliste mit Kündigungsfristen, IT-Asset-Rückgabe, Steuer/SV-Abmeldung. | [Felix Baumann / VibeMind](https://github.com/Flissel) | Claude | MIT |
 | [Preparing difficult conversations](https://github.com/clarityloop/skills/blob/HEAD/skills/preparing-difficult-conversations/SKILL.md) | Helps a manager prepare a difficult conversation about performance or behaviour, with the facts, what to say and how to open. | [ClarityLoop](https://github.com/clarityloop) | Claude + Codex | CC0-1.0 |
 
-## General HR support (87)
+## General HR support (89)
 
 | Skill | What it does | Author | Works with | Licence |
 |---|---|---|---|---|
@@ -340,3 +340,5 @@
 | [Tool whitelist](https://github.com/annawzhang/pm-hr-skills/blob/HEAD/skills/tool-whitelist/SKILL.md) | Restricts an HR agent to an approved list of tools | [张文婧 (Anna Zhang)](https://github.com/annawzhang) | Claude | MIT |
 | [UK first employee checklist](https://github.com/hollyhr/uk-hr-skills/blob/HEAD/skills/uk-first-employee-checklist/SKILL.md) | Makes a dated checklist for an employer in England, Scotland or Wales taking on their first employee, with a tested script and the official page for every task - right to work check, registering with HMRC and PAYE… | [HollyHR](https://github.com/hollyhr) | Claude + Codex | MIT |
 | [Zoho HR requests](https://github.com/ziz-lab/hr-claude-skills/blob/HEAD/skills/zoho-hr-requests/SKILL.md) | File HR requests in Zoho People. Submits SADAD bill payments to finance (Iqamas, work permits, dependants, exit and re-entry, travel), uploads signed salary confirmation letters, and tracks request status. | [ziz-lab](https://github.com/ziz-lab) | Claude | Not stated |
+| [Hired in france](https://github.com/LinaMahrouch/hired-in-france/blob/HEAD/hired-in-france/SKILL.md) | Helps international students get an internship, apprenticeship (alternance), student job or first job in France. | [Lina Mahrouch](https://github.com/LinaMahrouch) | Claude | MIT |
+| [Apec jobs scraper](https://github.com/benthepythondev00/apec-jobs-scraper-skill/blob/HEAD/skills/apec-jobs-scraper/SKILL.md) | Search French executive and manager jobs on APEC as flat JSON rows through the APEC Jobs Scraper Apify Actor, with 38 fields covering reference, title, company, location, department, salary range in EUR, contract type… | [Ben](https://github.com/benthepythondev00) | Claude | MIT |
